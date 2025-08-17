@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Letter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap"
+      rel="stylesheet" />
+  <link rel="stylesheet" href="love letter 2.css">
+  <script src="jquery.js"></script>
+  <script src="jquery2.1.js"></script>
+  <script src="love letter 2.js"></script>
+</head>
+<body>
+  <div id="envelope" class="close">
+    <div class="front flap"></div>
+    <div class="front pocket"></div>
+    <div class="letter">
+     <div class="words line1">To: My love</div>
+          <div class="words line2">Dear my love, you are so beautiful</div>
+          <div class="words line3">That every time i see you</div>
+          <div class="words line4">my world stops,</div>
+          <a class="words line5" href="letter.html">klik dicinii</a>
+    </div>
+    <div class="hearts">
+      <div class="heart a1"></div>
+      <div class="heart a2"></div>
+      <div class="heart a3"></div>
+    </div>
+  </div>
+
+  <!-- Tombol Open/Close -->
+  <div class="buttons">
+    <button id="open">Open</button>
+    <button id="reset">Close</button>
+  </div>
+
+  <style>
+    .buttons {
+      text-align: center;
+      margin-top: 170px; /* jarak dari amplop */
+    }
+
+    button {
+      background: #ff6f61;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin: 0 10px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #d9534f;
+    }
+  </style>
+</body>
+</html>
